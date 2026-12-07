@@ -33,12 +33,12 @@ Outils pris en charge :
 
 Dites à votre agent (Claude Code ou Codex), sur n'importe quelle machine :
 
-> Installe le dépôt GitHub `<votre-compte>/meta-fin-de-reponse` : clone-le, lis INSTALL-AGENT.md et suis-le.
+> Installe le dépôt GitHub `mounirelouali/meta-fin-de-reponse` : clone-le, lis INSTALL-AGENT.md et suis-le.
 
 ## Installation à la main
 
 ```bash
-git clone https://github.com/<votre-compte>/meta-fin-de-reponse.git
+git clone https://github.com/mounirelouali/meta-fin-de-reponse.git
 cd meta-fin-de-reponse
 ./install.sh --dry-run   # montre ce qui sera fait, sans rien toucher
 ./install.sh             # Claude Code
